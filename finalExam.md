@@ -4,6 +4,8 @@
 
 - Student Yichi Xu
 - Mentors Rongtong Jin
+
+Completed RIP-78 https://docs.google.com/document/d/1VWtonLh2uwQ1hU3rhYwUAhw2KNi803pZMW4KJkQFoYY/edit?tab=t.0#heading=h.nwczedg8v2na
   
 #### Merged PR：
 1. fix: Failed to find messages older than 3 days using message ID
